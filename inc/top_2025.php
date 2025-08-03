@@ -59,10 +59,44 @@
                       <li class="navili"><a href="">시공가이드</a></li>
                       <li class="navili"><a href="">주문제작</a></li>
                       <li class="navili"><a href="" class="orange-color">견적문의</a></li>
+					  <li class="navili searchicon">
+						<a href="#searchModal"  class="d-flex " >						
+							<svg xmlns="http://www.w3.org/2000/svg" class='searchsvg' width="22" height="22" viewBox="0 0 22 22" fill="none">
+								<circle cx="13.5" cy="8.75" r="7" stroke="currentColor" stroke-width="3"/>
+								<path d="M7.5 14.75L1.5 20.75" stroke="currentColor" stroke-width="3"/>
+							</svg>
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class='closesvg ' viewBox="0 0 24 24" fill="none">
+							<path d="M22 2L2 22" stroke="currentColor" stroke-width="3"/>
+							<path d="M22 22L2 2" stroke="currentColor" stroke-width="3"/>
+							</svg>
+									
+					    </a>
+					  </li>
                 </ul>
+				<div id='searchModal' class='modal position-absolute fade bg-white top-100 border-top w-100 border-bottom' >
+				
+					<div class="modal-content bg-white bg-opacity-75 backdrop-blur rounded-0 border-0 shadow-none">
+						<div class="modal-body d-flex align-items-center justify-content-center p-5">
+
+									<form method="GET" id="topFrm" name="topFrm" class="d-flex align-items-center border-bottom py-2" action="../product/product_search.php" onSubmit="teSearch(); return false;">				
+										<input type="text" name="ts" id="tss" class='border-0 flex-grow-1 fs-21 gmfont-m' placeholder="검색어를 입력해주세요" value="" maxlength="50">
+										<a href="#none"  onClick="teSearch()" class="d-flex searchicon gray-text">
+											
+											<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+											<circle cx="13.5" cy="8.75" r="7" stroke="#939393" stroke-width="3"/>
+											<path d="M7.5 14.75L1.5 20.75" stroke="#939393" stroke-width="3"/>
+											</svg>			
+										</a>
+									</form>
+						</div>
+					</div>
+			
+			</div>
 				
 			</div>
+			
  </header>	
+ 
 		
 		<script type="text/javascript">
 			

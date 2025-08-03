@@ -37,6 +37,42 @@
   width: 21px;
   height: 21px;
 }
+#hd .menu {
+  position: relative;
+  z-index: 2000;
+}
+#hd .menu .searchicon {
+  display: none;
+}
+#hd .menu .searchicon a {
+  color: var(--gray--text) !important;
+}
+#hd .menu .searchicon a svg {
+  width: 22px;
+}
+#hd .menu.fixed-top {
+  position: fixed !important;
+}
+#hd .menu.fixed-top .searchicon {
+  display: flex;
+}
+#hd .menu.fixed-top .searchicon .ok svg.closesvg {
+  display: block;
+}
+#hd .menu.fixed-top .searchicon .ok svg.searchsvg {
+  display: none;
+}
+#hd .menu.fixed-top .searchicon svg.closesvg {
+  display: none;
+}
+#hd .menu.fixed-top .searchicon svg.searchsvg {
+  display: block;
+}
+
+#searchModal a svg {
+  width: 24px;
+  height: 24px;
+}
 
 #main_banner .main_swiper_2025 {
   height: 460px;

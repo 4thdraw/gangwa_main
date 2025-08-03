@@ -5,6 +5,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // 퀵메뉴 상단  fix 로 인한 sticky  불가
     const quickSticky = document.getElementById('quick_sticky');
     const wrapper = document.querySelector('.mainContentwrapper');
+   
+// 실행
+bindModalToggle(".searchicon a");
+
+    
 
     
    if (!quickSticky || !wrapper) return;
@@ -25,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const scrollY = window.scrollY;
     const scrollBottom = scrollY + window.innerHeight;
     const wrapperBottom = wrapperTop + wrapperHeight;
-    const quickHeight = quickSticky.offsetHeight;
+    // const quickHeight = quickSticky.offsetHeight;
 
     // 상태 1: fix 상태
     if (scrollY >= wrapperTop && scrollBottom < wrapperBottom) {
@@ -63,6 +68,43 @@ window.addEventListener('scroll', onScroll, { passive: true });
 
   
 });
+
+function bindModalToggle(triggerSelector) {
+  const trigger = document.querySelector(triggerSelector);
+  if (!trigger) return;
+
+  trigger.addEventListener('click', (e) => {
+    e.preventDefault();
+
+    const href = e.target.closest('a')?.getAttribute('href');
+    if (!href || !href.startsWith('#')) return;
+
+    const targetId = href.slice(1);
+    const targetModal = document.getElementById(targetId);
+    if (!targetModal) return;
+
+    // 토글 show 클래스
+    const isOpen = targetModal.classList.contains('show');
+    targetModal.classList.toggle('show');
+    trigger.classList.toggle('ok');
+
+    if (!isOpen) {
+      // 스크롤 시 자동 닫기
+      const onScroll = () => {
+        targetModal.classList.remove('show');
+         trigger.classList.remove('ok');
+        window.removeEventListener('scroll', onScroll);
+      };
+      window.addEventListener('scroll', onScroll, { once: true });
+    }
+  });
+}
+
+
+
+
+
+
 
 function enableSmoothScrollToTop() {
     const topLinks = document.querySelectorAll('a[href="#top"]');

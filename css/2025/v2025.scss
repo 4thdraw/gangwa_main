@@ -2,7 +2,6 @@
     .gnbwrap{
         padding:33px 0;
     }
-    
     h1{
             img{
                 max-width:180px;
@@ -39,7 +38,72 @@
             }
         }
     }
+    .menu{
+        position:relative;
+        z-index: 2000;
+        
+
+       
+
+        .searchicon{
+                display: none;
+                a{
+                color: var(--gray--text) !important;
+                    svg{
+                        width:22px;
+                       
+                    }
+                }
+            }
+        &.fixed-top{
+            position: fixed !important;
+            .searchicon{
+                display: flex;
+                .ok{
+                    svg{
+                      
+                        &.closesvg{
+                            display: block;
+                        }
+                        &.searchsvg{
+                       
+                           display: none;
+                        }
+                    }
+
+                }
+                svg{
+                      
+                        &.closesvg{
+                            display: none
+                        }
+                        &.searchsvg{
+                       
+                           display: block
+                        }
+                    }
+            }
+            
+
+        }
+    }
 }
+#searchModal{
+
+    #tss{
+        
+        
+    } 
+    a{
+       svg{
+            width: 24px;
+            height: 24px;
+           
+        }
+    }
+  
+
+            }
 
 #main_banner{
     .main_swiper_2025{
@@ -243,5 +307,6 @@
         }
     }
 }
+
 
 
