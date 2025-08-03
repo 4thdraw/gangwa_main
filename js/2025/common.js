@@ -1,41 +1,92 @@
-document.addEventListener('DOMContentLoaded',()=>{
-  
+document.addEventListener('DOMContentLoaded', () => {
+    enableSmoothScrollToTop();
+    enableStickyNav();
 
-    scrollToTopSmooth();
-
-    const nav = document.querySelector('#hd .menu'); // 또는 .menu
- 
-
-    const navTop = nav.getBoundingClientRect().top + window.scrollY;
-    console.log(nav, navTop) // 166 수치가 콘솔에 찍힘힘
-
-    //  window.addEventListener('scroll', function () {
-    //     navTop = nav.getBoundingClientRect().top +body.scrollY; // 스크롤 시마다 새로 계산
-    //     console.log('스크롤 이벤트 발생 이 메세지 조차 출력이 안된다고고');
-    //     // 스크롤할때마다 실행되어야 한느데 안된다고고
-
-    //     // if (window.scrollY >= navTop) {
-    //     //     nav.classList.add('fixed-top');
-    //     // } else {
-    //     //     nav.classList.remove('fixed-top');
-    //     // }
-    // });
+    // 퀵메뉴 상단  fix 로 인한 sticky  불가
+    const quickSticky = document.getElementById('quick_sticky');
+    const wrapper = document.querySelector('.mainContentwrapper');
 
     
+   if (!quickSticky || !wrapper) return;
+
+    // 기준 위치 계산
+    let wrapperTop = wrapper.offsetTop;
+    let wrapperHeight = wrapper.offsetHeight;
+
+    let isFixed = false;
+    let isAtBottom = false;
+
+    const updateTriggerOffset = () => {
+      wrapperTop = wrapper.offsetTop;
+      wrapperHeight = wrapper.offsetHeight;
+    };
+
+    const onScroll = () => {
+    const scrollY = window.scrollY;
+    const scrollBottom = scrollY + window.innerHeight;
+    const wrapperBottom = wrapperTop + wrapperHeight;
+    const quickHeight = quickSticky.offsetHeight;
+
+    // 상태 1: fix 상태
+    if (scrollY >= wrapperTop && scrollBottom < wrapperBottom) {
+      if (!isFixed) {
+        quickSticky.classList.add('fixquick');        
+        quickSticky.classList.remove('bottom-position')
+        isFixed = true;
+        isAtBottom = false;
+      }
+    }
+    // 상태 2: wrapper 하단 도달 → fix 해제하고 absolute bottom 처리
+    else if (scrollBottom >= wrapperBottom) {
+      if (!isAtBottom) {
+        quickSticky.classList.remove('fixquick');       
+        quickSticky.classList.add('bottom-position')
+        isAtBottom = true;
+        isFixed = false;
+      }
+    }
+    // 상태 3: 위로 올라감 → 초기화
+    else if (scrollY < wrapperTop) {
+      quickSticky.classList.remove('fixquick');     
+      quickSticky.classList.remove('bottom-position')
+      isFixed = false;
+      isAtBottom = false;
+    }
+  };
+
+window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => {
+    updateTriggerOffset();
+    onScroll(); // 리사이즈 후 즉시 위치 반영
+  });
+   
+
+  
 });
 
-function scrollToTopSmooth() {
-    // 모든 a[href="#top"] 선택
+function enableSmoothScrollToTop() {
     const topLinks = document.querySelectorAll('a[href="#top"]');
+    const scrollTarget = document.scrollingElement || document.documentElement;
 
     topLinks.forEach(link => {
-      link.addEventListener('click', function (event) {
-        event.preventDefault(); // 기본 점프 동작 막기
-        document.body.scrollTo({
-            top: 0,
-            behavior: 'smooth'
+        link.addEventListener('click', (event) => {
+            event.preventDefault();
+            scrollTarget.scrollTo({
+                top: 0,
+                behavior: 'smooth'
             });
-       
-      });
+        });
     });
-  }
+}
+
+function enableStickyNav() {
+    const nav = document.querySelector('#hd .menu');
+    if (!nav) return;
+
+    const navTop = nav.getBoundingClientRect().top + window.scrollY;
+
+    window.addEventListener('scroll', () => {
+        const isSticky = window.scrollY >= navTop;
+        nav.classList.toggle('fixed-top', isSticky);
+    });
+}

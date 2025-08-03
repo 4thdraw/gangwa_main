@@ -39,7 +39,7 @@
             </h2>
         </div>
 	
-			<div class="menu  border-top border-bottom  py-1 ">
+			<div class="menu  border-top border-bottom  py-1 bg-white">
                 <ul class="mx-auto max-width py-2 navilist fw600 fs-20 d-flex justify-content-between align-items-center">
                       <li id="allmenu" class="navili">
 						<a href="#allNavi" class="d-flex flex-column align-items-center" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="allNavi">

@@ -157,6 +157,20 @@
   height: 30px;
 }
 
+#quick_sticky {
+  position: absolute;
+  left: calc(50% + 620px);
+  z-index: 1029;
+  top: 77px;
+  transition: 0.5s;
+}
+#quick_sticky.fixquick {
+  position: fixed;
+}
+#quick_sticky.bottom-position {
+  top: unset;
+  bottom: 30px;
+}
 #quick_sticky .quick_sticky_wrap .quick_sticky_item a {
   width: 90px;
   height: 90px;

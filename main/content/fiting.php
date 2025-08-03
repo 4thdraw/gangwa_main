@@ -355,7 +355,7 @@
 					</div>
 				</div>
 				<!-- 스포츠시설 -->
-				<div class="swiper-slide" data-id="fiting6"  data-tabnm="스포트시설">
+				<div class="swiper-slide" data-id="fiting6"  data-tabnm="스포츠시설">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
 							<a href="../product/product_list.php" class="productThumb">

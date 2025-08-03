@@ -5,7 +5,7 @@
 
 <?php include $kw_path."/main/content/mainSwiper.php"; ?>
 
-<div class='max-width d-flex mx-auto '>
+<div class='max-width d-flex mx-auto  position-relative mainContentwrapper'  >
 	<div class='kw_wrap d-flex flex-column align-items-center max-width mx-auto'>
 		<?php include $kw_path."/main/content/quration.php"; ?>
 		<?php include $kw_path."/main/content/fiting.php"; ?>
