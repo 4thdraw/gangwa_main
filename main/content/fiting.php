@@ -1,0 +1,468 @@
+<div id="fiting"  class="py-5">
+	<div class="max-width mx-auto py-4">
+		<h2 class='fw400 fs-33 line-height-1 mb-4 d-flex gap-2 align-items-center letter-spacing-0-5'>
+			<strong class='active-color fs-37 fw700 '>
+			이 장소엔? 이 제품! 
+			</strong>
+			공간맞춤 솔루션
+		</h2>
+		<div class="swiper">
+
+			<!-- 카테고리 탭 UI -->
+			<ul class="nav d-flex   fs-21  line-height-1 mb-4" id="fitingTab" >
+				<!-- <li role="presentation" class='barafter '>
+					<a href="#fiting0" class="active" >건물현관</a>					
+				</li>
+				<li role="presentation" class='barafter'>
+					<a href="#fiting1" >옥상/테라스</a>					
+				</li>
+				<li role="presentation"class='barafter'>
+					<a href="#fiting2" >공장/산업시설</a>
+				</li>
+				<li role="presentation"class='barafter'>
+					<a href="#fiting3" >학교/유치원</a>
+				</li>
+				<li role="presentation"class='barafter'>
+					<a href="#fiting4" >행사장</a>
+				</li>
+				<li role="presentation"class='barafter'>
+					<a href="#fiting5" >수영장/사우나</a>
+				</li>				 
+				<li role="presentation">
+					<a href="#fiting6" >스포츠시설</a>
+				</li> -->
+			</ul>
+				
+					
+						
+			<div class="swiper-wrapper" >
+				<!-- 건물현관 -->
+				<div class="swiper-slide" data-id="fiting0" data-tabnm="건물현관">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+				<!-- 옥상테라스 -->
+				<div class="swiper-slide" data-id="fiting1"  data-tabnm="옥상/테라스">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+				<!-- 공장/산업시설 -->
+				<div class="swiper-slide" data-id="fiting2"  data-tabnm="공장/산업시설">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+				<!-- 학교유치원 -->
+				<div class="swiper-slide" data-id="fiting3"  data-tabnm="학교/유치원">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+				<!-- 행사장 -->
+				<div class="swiper-slide" data-id="fiting4"  data-tabnm="행사장">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+				<!-- 수영장사우나 -->
+				<div class="swiper-slide" data-id="fiting5"  data-tabnm="수영장/사우나">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+				<!-- 스포츠시설 -->
+				<div class="swiper-slide" data-id="fiting6"  data-tabnm="스포트시설">
+					<div class="row g-4">
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting1.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 나일론매트 ]  미끄럼방지 수분 먼지제거    </p>
+								<p class='detailex'>
+								기능성매트 / 현관 출입구 사무실 발매트
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting2.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 보카시매트 ]  미끄럼방지 수분 먼지제거  </p>
+								<p class='detailex'>
+								기능성매트 / 베스트셀러 제품
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting3.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>현관매트 <span class='bar gray-dark-bg mx-2'></span> PVC매트  </span>
+								<p class='mb-0'>[ 나일론매트 ]  윗면 잔디소재로 먼지 및 </p>
+								<p class='detailex'>
+								 이물질 제거 탁월 / 바닥 고무
+								</p>
+							</div>							
+						</div>
+						<div class="col-6 col-md-4 col-lg-3">
+							<a href="../product/product_list.php" class="productThumb">
+								<img src="<?php echo $kw_url.'/img/2025/product/fiting4.jpg'; ?>" alt="">
+							</a>
+							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
+								<span class=' fw500 d-flex gray-origin gap-1'>로고매트 <span class='bar gray-dark-bg mx-2'></span> 카펫매트 </span>
+								<p class='mb-0'>[ 로고매트 ]  브랜드 홍보용 제작매트   </p>
+								<p class='detailex'>
+								원하는대로 인쇄가능
+								</p>
+							</div>							
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+    </div>
+		<script>
+
+	const kw_main_swiper_fiting = new Swiper('#fiting .swiper', {
+		loop: false,
+		slidesPerView: 1,
+  		spaceBetween: 0,
+		autoplay: {
+			delay: 6000,
+			disableOnInteraction: false,
+		},
+		pagination: {
+			el: '#fitingTab',						
+			bulletClass: 'text-tab', 
+			bulletActiveClass: 'orange-color',    
+			clickable: true,
+			renderBullet: function (index, className) {
+			 const realSlides = [...this.slides].filter(
+					slide => !slide.classList.contains('swiper-slide-duplicate')
+				);
+  			const slide = realSlides[index]; // 실제 슬라이드에만 기반
+			const tabName = slide?.dataset?.tabnm || `탭 ${index + 1}`;
+			const href = slide?.dataset?.id ? `#${slide.dataset.id}` : '#none';
+
+			return `
+				<li  class="barafter">
+					<a href="${href}" class="${className} d-block"  data-index="${index}" >${tabName}</a>
+				</li>
+			`;
+			}
+		},
+		on: {
+   init: function (swiper) {
+	swiper.slides.forEach((slide, i) => {
+	//console.log(`slide[${i}]`, slide.id, slide.dataset.tabnm, slide.classList.value);
+	});
+    document.querySelectorAll('#fitingTab .text-tab').forEach((el) => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        const index = Number(el.dataset.index);
+        //console.log('→ 클릭 인덱스:', index);
+        const moved = swiper.slideToLoop(3);
+		//console.log('▶️ slideToLoop 실행 결과:', moved); // undefined일 수 있지만 실행은 됨
+      });
+    });
+  },
+   slideChange: function () {
+   // console.log('🔄 slideChange! activeIndex:', this.activeIndex);
+    const activeSlide = this.slides[this.activeIndex];
+   // console.log('🟧 active slide:', activeSlide);
+  }
+  }
+	});
+
+</script>
+</div>
