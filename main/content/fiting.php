@@ -6,7 +6,7 @@
 			</strong>
 			공간맞춤 솔루션
 		</h2>
-		<div class="swiper">
+		<div class="swiper originswiper">
 
 			<!-- 카테고리 탭 UI -->
 			<ul class="nav d-flex   fs-21  line-height-1 mb-4" id="fitingTab" >
@@ -410,10 +410,34 @@
 			</div>
 
 		</div>
-    </div>
-		<script>
+		<div class='col-5 mx-auto px-4 mx-4 position-relative mt-5'>
+			<div class="swiper sndswiper   border-active-sub border-width-3 border rounded-pill mx-4 ">
+				<div class="swiper-wrapper text-center active-sub-color fs-21 fw500 ">
+					<div class="swiper-slide py-2">#건물현관 #건물로비 #카페출입구 #매장입구</div>
+					<div class="swiper-slide py-2">옥상테라스 해시</div>
+					<div class="swiper-slide py-2">공장산업시설 해시</div>
+					<div class="swiper-slide py-2">위의 슬라이드 해당 해쉬쉬</div>
+					<div class="swiper-slide py-2">위의 슬라이드 해당 해쉬쉬</div>
+					<div class="swiper-slide py-2">위의 슬라이드 해당 해쉬쉬</div>
+					<div class="swiper-slide py-2">스포츠시설 해시</div>
+				</div>			
+		  	</div>
+		  <div class="swiper-button-prev snd-prev"></div>
+  		  <div class="swiper-button-next snd-next"></div>
+		</div>
+		
 
-	const kw_main_swiper_fiting = new Swiper('#fiting .swiper', {
+    </div>
+	<script>
+	const navSwiper = new Swiper('.sndswiper', {
+		loop: false,
+		slidesPerView: 1,
+		navigation: {
+			prevEl: '.snd-prev',
+			nextEl: '.snd-next'
+		}
+	});
+	const kw_main_swiper_fiting = new Swiper('#fiting .originswiper.swiper', {
 		loop: false,
 		slidesPerView: 1,
   		spaceBetween: 0,
@@ -426,43 +450,37 @@
 			bulletClass: 'text-tab', 
 			bulletActiveClass: 'orange-color',    
 			clickable: true,
+
 			renderBullet: function (index, className) {
-			 const realSlides = [...this.slides].filter(
+			  const realSlides = [...this.slides].filter(
 					slide => !slide.classList.contains('swiper-slide-duplicate')
 				);
   			const slide = realSlides[index]; // 실제 슬라이드에만 기반
 			const tabName = slide?.dataset?.tabnm || `탭 ${index + 1}`;
 			const href = slide?.dataset?.id ? `#${slide.dataset.id}` : '#none';
 
-			return `
-				<li  class="barafter">
-					<a href="${href}" class="${className} d-block"  data-index="${index}" >${tabName}</a>
-				</li>
-			`;
-			}
+			 return `
+			 	<li  class="barafter ${className}">
+			 		<a href="${href}" class="d-block "  data-index="${index}" >${tabName}</a>
+			 	</li>
+			 `;
+			 }
 		},
 		on: {
    init: function (swiper) {
-	swiper.slides.forEach((slide, i) => {
-	//console.log(`slide[${i}]`, slide.id, slide.dataset.tabnm, slide.classList.value);
-	});
-    document.querySelectorAll('#fitingTab .text-tab').forEach((el) => {
-      el.addEventListener('click', (e) => {
-        e.preventDefault();
-        const index = Number(el.dataset.index);
-        //console.log('→ 클릭 인덱스:', index);
-        const moved = swiper.slideToLoop(3);
-		//console.log('▶️ slideToLoop 실행 결과:', moved); // undefined일 수 있지만 실행은 됨
-      });
-    });
+	
+    
   },
    slideChange: function () {
-   // console.log('🔄 slideChange! activeIndex:', this.activeIndex);
+   
     const activeSlide = this.slides[this.activeIndex];
-   // console.log('🟧 active slide:', activeSlide);
+   
   }
   }
 	});
+
+	kw_main_swiper_fiting.controller.control = navSwiper;
+    navSwiper.controller.control = kw_main_swiper_fiting;
 
 </script>
 </div>

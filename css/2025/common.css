@@ -347,12 +347,14 @@ a{
 .active-color{
     color: var(--blue--origin) !important;
 }
-
 .active-sub-color{
-    color: var(--blue--text) !important;
+    color: var(--blue--text-light) !important;
 }
 .orange-color{
     color: var(--orange-origin) !important;
+}
+.orange-color a {
+     color: var(--orange-origin) !important;
 }
 
 
@@ -559,6 +561,9 @@ a{
 .border-width-2{
     border-width: 2px !important;
 }
+.border-width-3{
+    border-width: 3px !important;
+}
 .line-height-0-8{
     line-height: 0.8 !important;
 }
@@ -591,6 +596,12 @@ a{
 }
 
 /* 데두리 색상 */
+.border-active{
+    border-color:var(--blue--origin) !important;
+}
+.border-active-sub{
+    border-color:var(--blue--text-light) !important;
+}
 .border-gray{
     border-color: #bababa !important;
 }

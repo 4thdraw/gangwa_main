@@ -69,6 +69,12 @@
   display: block;
 }
 
+#searchModal {
+  visibility: hidden;
+}
+#searchModal.show {
+  visibility: visible;
+}
 #searchModal a svg {
   width: 24px;
   height: 24px;
@@ -139,6 +145,12 @@
 #allProductlist .nav .active {
   color: var(--orange-origin) !important;
 }
+#fiting #fitingTab span {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
 #designGallery .swiper-slide {
   opacity: 1;
   transition: opacity 0.3s;

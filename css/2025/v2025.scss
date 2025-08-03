@@ -89,7 +89,12 @@
     }
 }
 #searchModal{
+    visibility: hidden;
 
+   &.show{
+    visibility: visible;
+
+   }
     #tss{
         
         
@@ -192,6 +197,16 @@
 }
 }
 
+#fiting{
+    #fitingTab{
+        span{ 
+            width : 30px;
+            height: 30px;
+            display: block;
+        }
+
+    }
+}
 #designGallery{         
         .swiper-slide{
             opacity: 1;
