@@ -412,7 +412,7 @@
 		</div>
 		<div class='col-5 mx-auto px-4 mx-4 position-relative mt-5'>
 			<div class="swiper sndswiper   border-active-sub border-width-3 border rounded-pill mx-4 ">
-				<div class="swiper-wrapper text-center active-sub-color fs-21 fw500 ">
+				<div class="swiper-wrapper text-center active-sub-light-color fs-21 fw500 ">
 					<div class="swiper-slide py-2">#건물현관 #건물로비 #카페출입구 #매장입구</div>
 					<div class="swiper-slide py-2">옥상테라스 해시</div>
 					<div class="swiper-slide py-2">공장산업시설 해시</div>
@@ -422,8 +422,8 @@
 					<div class="swiper-slide py-2">스포츠시설 해시</div>
 				</div>			
 		  	</div>
-		  <div class="swiper-button-prev snd-prev"></div>
-  		  <div class="swiper-button-next snd-next"></div>
+		  <div class="swiper-button-prev snd-prev active-sub-light-color"></div>
+  		  <div class="swiper-button-next snd-next active-sub-light-color"></div>
 		</div>
 		
 

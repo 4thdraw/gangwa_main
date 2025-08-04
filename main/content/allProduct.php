@@ -38,7 +38,7 @@
 				<div class="tab-pane fade show active" id="carpet" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -50,7 +50,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -62,7 +62,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -74,7 +74,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -86,7 +86,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -98,7 +98,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -110,7 +110,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -122,7 +122,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -138,7 +138,7 @@
 				<div class="tab-pane fade " id="grass" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -150,7 +150,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -162,7 +162,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -174,7 +174,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -186,7 +186,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -198,7 +198,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -210,7 +210,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -222,7 +222,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -238,7 +238,7 @@
 				<div class="tab-pane fade " id="entrance" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -250,7 +250,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -262,7 +262,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -274,7 +274,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -286,7 +286,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -298,7 +298,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -310,7 +310,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -322,7 +322,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -338,7 +338,7 @@
 				<div class="tab-pane fade " id="pvc" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -350,7 +350,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -362,7 +362,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -374,7 +374,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -386,7 +386,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -398,7 +398,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -410,7 +410,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -422,7 +422,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -438,7 +438,7 @@
 				<div class="tab-pane fade " id="prevent" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -450,7 +450,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -462,7 +462,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -474,7 +474,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -486,7 +486,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -498,7 +498,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -510,7 +510,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -522,7 +522,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -538,7 +538,7 @@
 				<div class="tab-pane fade " id="flooring" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -550,7 +550,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -562,7 +562,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -574,7 +574,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -586,7 +586,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -598,7 +598,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -610,7 +610,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -622,7 +622,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -638,7 +638,7 @@
 				<div class="tab-pane fade " id="etc" role="tabpanel">
 					<div class="row g-4">
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product1.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -650,7 +650,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product2.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -662,7 +662,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product3.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -674,7 +674,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product4.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -686,7 +686,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product5.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -698,7 +698,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product6.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -710,7 +710,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product7.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>
@@ -722,7 +722,7 @@
 							</div>							
 						</div>
 						<div class="col-6 col-md-4 col-lg-3">
-							<a href="../product/product_list.php" class="productThumb">
+							<a href="<?php echo $kw_url; ?>/page/prd_view.php?proid=" class="productThumb">
 								<img src="<?php echo $kw_url.'/img/2025/product/product8.jpg'; ?>" alt="">
 							</a>
 							<div class='d-flex flex-column  align-items-center fs-17 fw600 mt-3 mb-3'>

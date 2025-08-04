@@ -1,3 +1,4 @@
+@charset "UTF-8";
 #hd .gnbwrap {
   padding: 33px 0;
 }
@@ -11,12 +12,6 @@
 #hd .searchbox input {
   line-height: 26px;
   margin-top: 1px;
-}
-#hd .searchbox ::-moz-placeholder {
-  color: var(--gray--text);
-  font-size: 17px;
-  font-weight: 500;
-  letter-spacing: -0.05em;
 }
 #hd .searchbox ::placeholder {
   color: var(--gray--text);
@@ -161,8 +156,7 @@
 #designGallery .swiper-slide img {
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 #privateQna i svg {
@@ -229,4 +223,10 @@
   background: var(--gray--s-light);
   font-size: 25px;
   font-weight: 700;
-}/*# sourceMappingURL=v2025.css.map */
+}
+#nav_open {
+  z-index: 10000;
+  background: rgba(255, 255, 255, 0.6); /* 반투명 흰색 */
+  backdrop-filter: blur(10px); /* 블러 효과 */
+  -webkit-backdrop-filter: blur(10px); /* Safari 지원용 */
+}

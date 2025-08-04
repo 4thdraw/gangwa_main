@@ -3,7 +3,7 @@
 		<div class="titlemore d-flex justify-content-between align-items-center mb-4">
 			<h2 class=' d-flex gap-2 align-items-center line-height-1'>
 				<i class='private-icon me-1 active-color d-flex'>
-					<?php include($$kw_path."/img/2025/svgicon/paper.html"); ?>
+					<?php include($kw_path."/img/2025/svgicon/paper.html"); ?>
 				</i>
 				<strong class="fs-33 fw600">
 					1:1 견적문의
@@ -19,7 +19,7 @@
 						<span class='text-white active-bg rounded-3 px-2'>제품문의</span>
 						<span class='d-flex align-items-center gap-1'>
 							<i class='d-flex  lock-icon'>
-								<?php include($$kw_path."/img/2025/svgicon/lock.html"); ?>
+								<?php include($kw_path."/img/2025/svgicon/lock.html"); ?>
 							</i>
 							TINO5 매장 발매트 제작 관련 문의
 						</span>
@@ -36,7 +36,7 @@
 						<span class='text-white active-sub-color-bg rounded-3 px-2'>구입문의</span>
 						<span class='d-flex align-items-center gap-1'>
 							<i class='d-flex  lock-icon'>
-								<?php include($$kw_path."/img/2025/svgicon/lock.html"); ?>
+								<?php include($kw_path."/img/2025/svgicon/lock.html"); ?>
 							</i>
 							TINO5 매장 발매트 제작 관련 문의
 						</span>
@@ -53,7 +53,7 @@
 						<span class='text-white active-sub-color-bg rounded-3 px-2'>구입문의</span>
 						<span class='d-flex align-items-center gap-1'>
 							<i class='d-flex  lock-icon'>
-								<?php include($$kw_path."/img/2025/svgicon/lock.html"); ?>
+								<?php include($kw_path."/img/2025/svgicon/lock.html"); ?>
 							</i>
 							TINO5 매장 발매트 제작 관련 문의
 						</span>
@@ -70,7 +70,7 @@
 						<span class='text-white  gray-dark-bg rounded-3 px-2'>기타문의</span>
 						<span class='d-flex align-items-center gap-1'>
 							<i class='d-flex  lock-icon'>
-								<?php include($$kw_path."/img/2025/svgicon/lock.html"); ?>
+								<?php include($kw_path."/img/2025/svgicon/lock.html"); ?>
 							</i>
 							TINO5 매장 발매트 제작 관련 문의
 						</span>
@@ -87,7 +87,7 @@
 						<span class='text-white active-bg rounded-3 px-2'>제품문의</span>
 						<span class='d-flex align-items-center gap-1'>
 							<i class='d-flex  lock-icon'>
-								<?php include($$kw_path."/img/2025/svgicon/lock.html"); ?>
+								<?php include($kw_path."/img/2025/svgicon/lock.html"); ?>
 							</i>
 							TINO5 매장 발매트 제작 관련 문의
 						</span>

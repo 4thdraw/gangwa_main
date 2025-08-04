@@ -13,7 +13,7 @@
             </p>
         </div>
          <div class="max-width mx-auto d-flex justify-content-between align-items-center gnbwrap"> 
-            <h1 class="w-0"><a href="/index_2025.html">                   
+            <h1 class="w-0"><a href="<?php echo $kw_url; ?>/main/main_2025.php">                   
                
 			<?php include($kw_path."/img/2025/logo/mainlogo.html"); ?>
 				
@@ -53,12 +53,12 @@
 							
 						</a>
 					  </li>
-                      <li class="navili"><a href="">제품보기</a></li>
+                      <li class="navili"><a href="<?php echo $kw_url; ?>/page/prd_list.php?pronm=prd_all">제품보기</a></li>
                       <li class="navili"><a href="">공간별추천</a></li>
-                      <li class="navili"><a href="">시공갤러리</a></li>
+                      <li class="navili"><a href="<?php echo $kw_url; ?>/page/gallery_list.php?pronm=prd_all">시공갤러리</a></li>
                       <li class="navili"><a href="">시공가이드</a></li>
                       <li class="navili"><a href="">주문제작</a></li>
-                      <li class="navili"><a href="" class="orange-color">견적문의</a></li>
+                      <li class="navili"><a href="<?php echo $kw_url; ?>/page/board_list.php?boarden=INQUIRY&board=견적문의" class="orange-color">견적문의</a></li>
 					  <li class="navili searchicon">
 						<a href="#searchModal"  class="d-flex " >						
 							<svg xmlns="http://www.w3.org/2000/svg" class='searchsvg' width="22" height="22" viewBox="0 0 22 22" fill="none">
@@ -91,11 +91,11 @@
 						</div>
 					</div>
 			
-			</div>
-				
+			    </div>				
 			</div>
 			
  </header>	
+ <?php include_once($kw_path.'/inc/allNavi.php'); ?>
  
 		
 		<script type="text/javascript">

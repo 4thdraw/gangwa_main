@@ -1,5 +1,11 @@
-<?php include "../inc/header_2025.php"; ?>
-<?php include "../inc/top_2025.php"; ?>
+<?php 
+define('_INDEX_',true);
+//하단고객센터 노출관련 변수
+define('_FC_', true);
+include_once("../config.php");
+ ?>
+<?php include_once($kw_path."/inc/header_2025.php"); ?>
+<?php include_once($kw_path."/inc/top_2025.php"); ?>
 
 <!--메인상단-->		
 
@@ -17,4 +23,4 @@
 	<?php include $kw_path."/inc/quick_sticky.php"; ?>
 </div>
 
-<?php include "../inc/footer_2025.php"; ?>
+<?php include_once($kw_path."/inc/footer_2025.php"); ?>
